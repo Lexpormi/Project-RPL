@@ -1,0 +1,433 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #123f8c;
+    --secondary: #2563eb;
+    --dark: #172b4d;
+    --light: #f4f7fc;
+    --white: #ffffff;
+}
+
+body {
+    color: var(--dark);
+    background: white;
+}
+
+
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 35px;
+}
+
+.logo h2 {
+    font-size: 19px;
+    color: var(--primary);
+}
+
+.logo small {
+    color: #777;
+    font-size: 10px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 13px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-menu a:hover {
+    color: var(--secondary);
+}
+
+.btn-nav {
+    text-decoration: none;
+    background: var(--primary);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+
+
+.hero {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.tag, .subtitle {
+    color: var(--secondary);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    margin: 20px 0;
+    color: var(--dark);
+}
+
+.hero h1 span {
+    color: var(--secondary);
+}
+
+.hero p {
+    color: #777;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary, .btn-outline {
+    padding: 14px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.12);
+}
+
+
+
+.stats {
+    background: var(--primary);
+    padding: 35px 10%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    color: white;
+}
+
+.stat-item h2 {
+    font-size: 30px;
+}
+
+.stat-item p {
+    font-size: 13px;
+    opacity: .8;
+}
+
+
+
+.section {
+    padding: 90px 25px;
+}
+
+.profil {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.profil-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.profil-content h2,
+.section-heading h2 {
+    font-size: 32px;
+    margin: 15px 0;
+    line-height: 1.4;
+}
+
+.profil-content p {
+    color: #777;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.profil-content .btn-primary {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+
+
+.program {
+    background: var(--light);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #777;
+}
+
+.program-grid, .berita-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.program-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    transition: .3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,.04);
+}
+
+.program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.program-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.program-card h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.program-card p {
+    color: #777;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+
+.pendaftaran {
+    background: linear-gradient(120deg, #123f8c, #2563eb);
+    padding: 65px 10%;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.pendaftaran span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.pendaftaran h2 {
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.pendaftaran p {
+    font-size: 13px;
+    opacity: .8;
+}
+
+.btn-white {
+    background: white;
+    color: var(--primary);
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+
+
+footer {
+    background: #101f38;
+    color: white;
+    padding: 60px 10% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+.footer-grid h3 {
+    margin-bottom: 20px;
+}
+
+.footer-grid p {
+    color: #aebbd0;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-grid a {
+    display: block;
+    color: #aebbd0;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #30405a;
+    padding-top: 20px;
+    color: #aebbd0;
+    font-size: 11px;
+}
+
+
+
+@media (max-width: 900px) {
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .profil {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .btn-nav {
+        font-size: 11px;
+    }
+
+    .hero, .profil {
+        grid-template-columns: 1fr;
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .program-grid, .berita-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profil-image img {
+        height: 280px;
+    }
+
+    .pendaftaran {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+}
